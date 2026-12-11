@@ -81,6 +81,7 @@ html.still .st{transition:none}
 <script>
 var L=[{"no": 11, "bday": "Day 0-2", "bno": 11, "voices": ["F2"], "segs": [{"kind": "문제", "show": "6과 9의 최소공배수를 구하세요.", "say": "데이 영 다시 이, 십일 번 문제. 육과 구의 최소공배수를 구하세요.", "audio": "audio/n11_s01.mp3", "dur": 5.5}, {"kind": "풀이", "show": "6의 배수: 6, 12, 18, …", "say": "육의 배수: 육, 십이, 십팔, 등", "audio": "audio/n11_s02.mp3", "dur": 2.86}, {"kind": "풀이", "show": "9의 배수: 9, 18, …", "say": "구의 배수: 구, 십팔, 등", "audio": "audio/n11_s03.mp3", "dur": 2.3}, {"kind": "풀이", "show": "두 줄에 처음 함께 나오는 수", "say": "두 줄에 처음 함께 나오는 수", "audio": "audio/n11_s04.mp3", "dur": 2.51}, {"kind": "답", "show": "답: 18", "say": "답: 십팔", "audio": "audio/n11_s05.mp3", "dur": 1.39}]}, {"no": 12, "bday": "Day 0-2", "bno": 12, "voices": ["F2"], "segs": [{"kind": "문제", "show": "연필 16개와 공책 40개를 남김없이 똑같이 나누어 주려고 해요. 최대 몇 명에게 나누어 줄 수 있나요?", "say": "데이 영 다시 이, 십이 번 문제. 연필 열여섯 개와 공책 마흔 개를 남김없이 똑같이 나누어 주려고 해요. 최대 몇 명에게 나누어 줄 수 있나요?", "audio": "audio/n12_s01.mp3", "dur": 10.73}, {"kind": "풀이", "show": "두 수를 모두 나누어떨어지게 하는 가장 큰 수 → 최대공약수", "say": "두 수를 모두 나누어떨어지게 하는 가장 큰 수, 최대공약수", "audio": "audio/n12_s02.mp3", "dur": 4.6}, {"kind": "풀이", "show": "16과 40의 최대공약수: 8", "say": "십육과 사십의 최대공약수: 팔", "audio": "audio/n12_s03.mp3", "dur": 2.79}, {"kind": "답", "show": "답: 8명", "say": "답: 여덟 명", "audio": "audio/n12_s04.mp3", "dur": 1.6}]}],cur=null,i=-1,a=new Audio(),done={},playing=false;
 var $=function(id){return document.getElementById(id)};
+function choices(h){return /②/.test(h)?h.replace(/\s*([\u2460-\u2469])/g,'<br>$1'):h}
 function mathify(t){
  t=t.replace(/[「」]/g,function(c){return c==='「'?'‘':'’'});
  t=t.replace(/(\d) (cm²|cm³|cm|mm|km|m²|m|kg|g|L|mL)(?![A-Za-z])/g,'$1\u00a0$2');
@@ -97,7 +98,7 @@ function cls(k){return k==='답'?' ans':k==='어떻게 생각했나'?' think':k=
 function tabs(){ $('tabs').innerHTML=L.map(function(x){return '<button data-n="'+x.no+'"'+(cur&&x.no==cur.no?' class="on"':'')+'><small class="bd">'+x.bday.replace('Day ','')+'</small>'+x.bno+'번'+(done[x.no]?'<span class="ok">●</span>':'')+'</button>'}).join('');
  Array.prototype.forEach.call(document.querySelectorAll('#tabs button'),function(b){b.onclick=function(){pick(+b.dataset.n,true)}}) }
 function pick(n,auto){stop();cur=L.filter(function(x){return x.no==n})[0]||L[0];i=-1;tabs();
- $('ql').textContent=cur.bday+' · '+cur.bno+'번';$('qt').innerHTML=mathify(cur.segs[0].show);
+ $('ql').textContent=cur.bday+' · '+cur.bno+'번';$('qt').innerHTML=choices(mathify(cur.segs[0].show));
  $('steps').innerHTML=cur.segs.slice(1).map(function(s,j){return '<li class="st'+cls(s.kind)+'" id="s'+(j+1)+'"><span class="dot">'+(s.kind==='답'?'✓':(j+1))+'</span><div class="box"><div class="k">'+s.kind+'</div><div class="t">'+mathify(s.show)+'</div></div></li>'}).join('');
  Array.prototype.forEach.call(document.querySelectorAll('.st'),function(e){e.onclick=function(){go(+e.id.slice(1))}});$('qc').onclick=function(){go(0)};
  $('done').classList.remove('show');prog();history.replaceState(null,'','#'+HP+cur.no);if(auto)go(0)}
