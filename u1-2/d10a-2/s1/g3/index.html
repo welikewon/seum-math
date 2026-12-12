@@ -79,7 +79,7 @@ html.still .st{transition:none}
 <button id="fwd" aria-label="다음 줄">⏭</button>
 </div></div>
 <script>
-var L=[{"no": 11, "bday": "Day 10A-2", "bno": 11, "voices": ["F2"], "segs": [{"kind": "문제", "show": "4001을 올림하여 천의 자리까지 나타내세요.", "say": "데이 십에이마이너스 이, 십일 번 문제. 사천일을 올림하여 천의 자리까지 나타내세요.", "audio": "audio/n11_s01.mp3", "dur": 6.83}, {"kind": "풀이", "show": "천의 자리 아래 수 1이 0이 아니면 올려요.", "say": "천의 자리 아래 수 일이 영이 아니면 올려요.", "audio": "audio/n11_s02.mp3", "dur": 3.48}, {"kind": "풀이", "show": "4001 → 5000", "say": "사천일은 오천", "audio": "audio/n11_s03.mp3", "dur": 1.6}, {"kind": "답", "show": "답: 5000", "say": "답: 오천", "audio": "audio/n11_s04.mp3", "dur": 1.39}]}, {"no": 12, "bday": "Day 10A-2", "bno": 12, "voices": ["F2"], "segs": [{"kind": "문제", "show": "학생 75명이 한 대에 12명까지 탈 수 있는 버스를 타려고 해요. 버스는 적어도 몇 대가 필요한가요?", "say": "데이 십에이마이너스 이, 십이 번 문제. 학생 일흔다섯 명이 한 대에 열두 명까지 탈 수 있는 버스를 타려고 해요. 버스는 적어도 몇 대가 필요한가요?", "audio": "audio/n12_s01.mp3", "dur": 10.8}, {"kind": "풀이", "show": "75 ÷ 12 = 6 … 3", "say": "칠십오 나누기 십이는 몫 육, 나머지 삼", "audio": "audio/n12_s02.mp3", "dur": 3.48}, {"kind": "풀이", "show": "남은 3명도 타야 하므로 올림해요: 7대", "say": "남은 세 명도 타야 하므로 올림해요: 일곱 대", "audio": "audio/n12_s03.mp3", "dur": 3.69}, {"kind": "답", "show": "답: 7대", "say": "답: 일곱 대", "audio": "audio/n12_s04.mp3", "dur": 1.53}]}],cur=null,i=-1,a=new Audio(),done={},playing=false;
+var L=[{"no": 11, "bday": "Day 10A-2", "bno": 11, "voices": ["F2"], "segs": [{"kind": "문제", "show": "4001을 올림하여 천의 자리까지 나타내세요.", "say": "데이 십 에이 다시 이, 십일 번 문제. 사천일을 올림하여 천의 자리까지 나타내세요.", "audio": "audio/n11_s01.mp3", "dur": 6.62}, {"kind": "풀이", "show": "천의 자리 아래 수 1이 0이 아니면 올려요.", "say": "천의 자리 아래 수 일이 영이 아니면 올려요.", "audio": "audio/n11_s02.mp3", "dur": 3.48}, {"kind": "풀이", "show": "4001 → 5000", "say": "사천일은 오천", "audio": "audio/n11_s03.mp3", "dur": 1.6}, {"kind": "답", "show": "답: 5000", "say": "답: 오천", "audio": "audio/n11_s04.mp3", "dur": 1.39}]}, {"no": 12, "bday": "Day 10A-2", "bno": 12, "voices": ["F2"], "segs": [{"kind": "문제", "show": "학생 75명이 한 대에 12명까지 탈 수 있는 버스를 타려고 해요. 버스는 적어도 몇 대가 필요한가요?", "say": "데이 십 에이 다시 이, 십이 번 문제. 학생 일흔다섯 명이 한 대에 열두 명까지 탈 수 있는 버스를 타려고 해요. 버스는 적어도 몇 대가 필요한가요?", "audio": "audio/n12_s01.mp3", "dur": 10.66}, {"kind": "풀이", "show": "75 ÷ 12 = 6 … 3", "say": "칠십오 나누기 십이는 몫 육, 나머지 삼", "audio": "audio/n12_s02.mp3", "dur": 3.48}, {"kind": "풀이", "show": "남은 3명도 타야 하므로 올림해요: 7대", "say": "남은 세 명도 타야 하므로 올림해요: 일곱 대", "audio": "audio/n12_s03.mp3", "dur": 3.69}, {"kind": "답", "show": "답: 7대", "say": "답: 일곱 대", "audio": "audio/n12_s04.mp3", "dur": 1.53}]}],cur=null,i=-1,a=new Audio(),done={},playing=false;
 var $=function(id){return document.getElementById(id)};
 function choices(h){return /②/.test(h)?h.replace(/\s*([\u2460-\u2469])/g,'<br>$1'):h}
 function mathify(t){
@@ -91,6 +91,7 @@ function mathify(t){
  t=t.replace(/(\d+)\/(\d+)/g,'\u0003$1\u0004$2\u0005');
  t=t.replace(/(\d+)\^\{([^}]*)\}/g,'\u0006$1\u0007$2\u0008');
  t=t.replace(/\^\{([^}]*)\}/g,'<sup>$1</sup>');
+ t=t.replace(/\^([□△○]|\d+)/g,'<sup>$1</sup>');
  return t.replace(/\u0001/g,'<span class="op">').replace(/\u0002/g,'</span><wbr>')
   .replace(/\u0003/g,'<span class="fr"><span>').replace(/\u0004/g,'</span><span>').replace(/\u0005/g,'</span></span>')
   .replace(/\u0006/g,'<span class="m">').replace(/\u0007/g,'<sup>').replace(/\u0008/g,'</sup></span>');

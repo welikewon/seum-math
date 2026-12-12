@@ -91,6 +91,7 @@ function mathify(t){
  t=t.replace(/(\d+)\/(\d+)/g,'\u0003$1\u0004$2\u0005');
  t=t.replace(/(\d+)\^\{([^}]*)\}/g,'\u0006$1\u0007$2\u0008');
  t=t.replace(/\^\{([^}]*)\}/g,'<sup>$1</sup>');
+ t=t.replace(/\^([□△○]|\d+)/g,'<sup>$1</sup>');
  return t.replace(/\u0001/g,'<span class="op">').replace(/\u0002/g,'</span><wbr>')
   .replace(/\u0003/g,'<span class="fr"><span>').replace(/\u0004/g,'</span><span>').replace(/\u0005/g,'</span></span>')
   .replace(/\u0006/g,'<span class="m">').replace(/\u0007/g,'<sup>').replace(/\u0008/g,'</sup></span>');

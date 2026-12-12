@@ -79,7 +79,7 @@ html.still .st{transition:none}
 <button id="fwd" aria-label="다음 줄">⏭</button>
 </div></div>
 <script>
-var L=[{"no": 11, "bday": "Day 10A-1", "bno": 11, "voices": ["F2"], "segs": [{"kind": "문제", "show": "372를 올림하여 십의 자리까지 나타내세요.", "say": "데이 십에이마이너스 일, 십일 번 문제. 삼백칠십이를 올림하여 십의 자리까지 나타내세요.", "audio": "audio/n11_s01.mp3", "dur": 7.17}, {"kind": "풀이", "show": "십의 자리 아래 수 2가 0이 아니면 올려요.", "say": "십의 자리 아래 수 이가 영이 아니면 올려요.", "audio": "audio/n11_s02.mp3", "dur": 3.34}, {"kind": "풀이", "show": "372 → 380", "say": "삼백칠십이는 삼백팔십", "audio": "audio/n11_s03.mp3", "dur": 2.23}, {"kind": "답", "show": "답: 380", "say": "답: 삼백팔십", "audio": "audio/n11_s04.mp3", "dur": 1.81}]}, {"no": 12, "bday": "Day 10A-1", "bno": 12, "voices": ["F2"], "segs": [{"kind": "문제", "show": "372를 버림하여 십의 자리까지 나타내세요.", "say": "데이 십에이마이너스 일, 십이 번 문제. 삼백칠십이를 버림하여 십의 자리까지 나타내세요.", "audio": "audio/n12_s01.mp3", "dur": 7.11}, {"kind": "풀이", "show": "십의 자리 아래 수를 모두 0으로 버려요.", "say": "십의 자리 아래 수를 모두 영으로 버려요.", "audio": "audio/n12_s02.mp3", "dur": 3.07}, {"kind": "풀이", "show": "372 → 370", "say": "삼백칠십이는 삼백칠십", "audio": "audio/n12_s03.mp3", "dur": 2.23}, {"kind": "답", "show": "답: 370", "say": "답: 삼백칠십", "audio": "audio/n12_s04.mp3", "dur": 1.81}]}],cur=null,i=-1,a=new Audio(),done={},playing=false;
+var L=[{"no": 11, "bday": "Day 10A-1", "bno": 11, "voices": ["F2"], "segs": [{"kind": "문제", "show": "372를 올림하여 십의 자리까지 나타내세요.", "say": "데이 십 에이 다시 일, 십일 번 문제. 삼백칠십이를 올림하여 십의 자리까지 나타내세요.", "audio": "audio/n11_s01.mp3", "dur": 6.97}, {"kind": "풀이", "show": "십의 자리 아래 수 2가 0이 아니면 올려요.", "say": "십의 자리 아래 수 이가 영이 아니면 올려요.", "audio": "audio/n11_s02.mp3", "dur": 3.34}, {"kind": "풀이", "show": "372 → 380", "say": "삼백칠십이는 삼백팔십", "audio": "audio/n11_s03.mp3", "dur": 2.23}, {"kind": "답", "show": "답: 380", "say": "답: 삼백팔십", "audio": "audio/n11_s04.mp3", "dur": 1.81}]}, {"no": 12, "bday": "Day 10A-1", "bno": 12, "voices": ["F2"], "segs": [{"kind": "문제", "show": "372를 버림하여 십의 자리까지 나타내세요.", "say": "데이 십 에이 다시 일, 십이 번 문제. 삼백칠십이를 버림하여 십의 자리까지 나타내세요.", "audio": "audio/n12_s01.mp3", "dur": 6.9}, {"kind": "풀이", "show": "십의 자리 아래 수를 모두 0으로 버려요.", "say": "십의 자리 아래 수를 모두 영으로 버려요.", "audio": "audio/n12_s02.mp3", "dur": 3.07}, {"kind": "풀이", "show": "372 → 370", "say": "삼백칠십이는 삼백칠십", "audio": "audio/n12_s03.mp3", "dur": 2.23}, {"kind": "답", "show": "답: 370", "say": "답: 삼백칠십", "audio": "audio/n12_s04.mp3", "dur": 1.81}]}],cur=null,i=-1,a=new Audio(),done={},playing=false;
 var $=function(id){return document.getElementById(id)};
 function choices(h){return /②/.test(h)?h.replace(/\s*([\u2460-\u2469])/g,'<br>$1'):h}
 function mathify(t){
@@ -91,6 +91,7 @@ function mathify(t){
  t=t.replace(/(\d+)\/(\d+)/g,'\u0003$1\u0004$2\u0005');
  t=t.replace(/(\d+)\^\{([^}]*)\}/g,'\u0006$1\u0007$2\u0008');
  t=t.replace(/\^\{([^}]*)\}/g,'<sup>$1</sup>');
+ t=t.replace(/\^([□△○]|\d+)/g,'<sup>$1</sup>');
  return t.replace(/\u0001/g,'<span class="op">').replace(/\u0002/g,'</span><wbr>')
   .replace(/\u0003/g,'<span class="fr"><span>').replace(/\u0004/g,'</span><span>').replace(/\u0005/g,'</span></span>')
   .replace(/\u0006/g,'<span class="m">').replace(/\u0007/g,'<sup>').replace(/\u0008/g,'</sup></span>');
