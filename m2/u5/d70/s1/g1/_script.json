@@ -1,0 +1,234 @@
+[
+ {
+  "no": 1,
+  "bday": "Day 70",
+  "bno": 1,
+  "voices": [
+   "F2"
+  ],
+  "segs": [
+   {
+    "kind": "문제",
+    "show": "△ABC에서 DE ∥ BC이고 AD = 4 cm, AB = 10 cm, AE = 6 cm일 때, AC의 길이를 구하세요.",
+    "say": "데이 칠십, 일 번 문제. 삼각형 에이비씨에서 디이 평행 비씨이고 에이디는 사 센티미터, 에이비는 십 센티미터, 에이이는 육 센티미터일 때, 에이씨의 길이를 구하세요.",
+    "audio": "audio/n1_s01.mp3",
+    "dur": 12.47
+   },
+   {
+    "kind": "어떻게 생각했나",
+    "show": "AD : AB = AE : AC",
+    "say": "어떻게 생각했는지 볼까요? 에이디 대 에이비는 에이이 대 에이씨",
+    "audio": "audio/n1_s02.mp3",
+    "dur": 5.22
+   },
+   {
+    "kind": "풀이",
+    "show": "4 : 10 = 6 : AC",
+    "say": "사 대 십은 육 대 에이씨",
+    "audio": "audio/n1_s03.mp3",
+    "dur": 2.09
+   },
+   {
+    "kind": "풀이",
+    "show": "AC = 15 cm",
+    "say": "에이씨는 십오 센티미터",
+    "audio": "audio/n1_s04.mp3",
+    "dur": 2.02
+   },
+   {
+    "kind": "답",
+    "show": "답: 15 cm",
+    "say": "답: 십오 센티미터",
+    "audio": "audio/n1_s05.mp3",
+    "dur": 1.95
+   }
+  ]
+ },
+ {
+  "no": 2,
+  "bday": "Day 70",
+  "bno": 2,
+  "voices": [
+   "F2"
+  ],
+  "segs": [
+   {
+    "kind": "문제",
+    "show": "△ABC에서 DE ∥ BC이고 AD = 3 cm, DB = 6 cm, AE = 4 cm일 때, EC의 길이를 구하세요.",
+    "say": "데이 칠십, 이 번 문제. 삼각형 에이비씨에서 디이 평행 비씨이고 에이디는 삼 센티미터, 디비는 육 센티미터, 에이이는 사 센티미터일 때, 이씨의 길이를 구하세요.",
+    "audio": "audio/n2_s01.mp3",
+    "dur": 12.26
+   },
+   {
+    "kind": "어떻게 생각했나",
+    "show": "AD : DB = AE : EC",
+    "say": "어떻게 생각했는지 볼까요? 에이디 대 디비는 에이이 대 이씨",
+    "audio": "audio/n2_s02.mp3",
+    "dur": 4.81
+   },
+   {
+    "kind": "풀이",
+    "show": "3 : 6 = 4 : EC",
+    "say": "삼 대 육은 사 대 이씨",
+    "audio": "audio/n2_s03.mp3",
+    "dur": 2.02
+   },
+   {
+    "kind": "풀이",
+    "show": "EC = 8 cm",
+    "say": "이씨는 팔 센티미터",
+    "audio": "audio/n2_s04.mp3",
+    "dur": 1.81
+   },
+   {
+    "kind": "답",
+    "show": "답: 8 cm",
+    "say": "답: 팔 센티미터",
+    "audio": "audio/n2_s05.mp3",
+    "dur": 1.88
+   }
+  ]
+ },
+ {
+  "no": 3,
+  "bday": "Day 70",
+  "bno": 3,
+  "voices": [
+   "F2"
+  ],
+  "segs": [
+   {
+    "kind": "문제",
+    "show": "△ABC에서 DE ∥ BC이고 AD = 5 cm, AB = 15 cm, BC = 12 cm일 때, DE의 길이를 구하세요.",
+    "say": "데이 칠십, 삼 번 문제. 삼각형 에이비씨에서 디이 평행 비씨이고 에이디는 오 센티미터, 에이비는 십오 센티미터, 비씨는 십이 센티미터일 때, 디이의 길이를 구하세요.",
+    "audio": "audio/n3_s01.mp3",
+    "dur": 12.47
+   },
+   {
+    "kind": "어떻게 생각했나",
+    "show": "AD : AB = DE : BC",
+    "say": "어떻게 생각했는지 볼까요? 에이디 대 에이비는 디이 대 비씨",
+    "audio": "audio/n3_s02.mp3",
+    "dur": 4.88
+   },
+   {
+    "kind": "풀이",
+    "show": "5 : 15 = DE : 12",
+    "say": "오 대 십오는 디이 대 십이",
+    "audio": "audio/n3_s03.mp3",
+    "dur": 2.16
+   },
+   {
+    "kind": "풀이",
+    "show": "DE = 4 cm",
+    "say": "디이는 사 센티미터",
+    "audio": "audio/n3_s04.mp3",
+    "dur": 1.81
+   },
+   {
+    "kind": "답",
+    "show": "답: 4 cm",
+    "say": "답: 사 센티미터",
+    "audio": "audio/n3_s05.mp3",
+    "dur": 1.88
+   }
+  ]
+ },
+ {
+  "no": 4,
+  "bday": "Day 70",
+  "bno": 4,
+  "voices": [
+   "F2"
+  ],
+  "segs": [
+   {
+    "kind": "문제",
+    "show": "△ABC에서 DE ∥ BC이고 AE = 6 cm, EC = 3 cm, DE = 8 cm일 때, BC의 길이를 구하세요.",
+    "say": "데이 칠십, 사 번 문제. 삼각형 에이비씨에서 디이 평행 비씨이고 에이이는 육 센티미터, 이씨는 삼 센티미터, 디이는 팔 센티미터일 때, 비씨의 길이를 구하세요.",
+    "audio": "audio/n4_s01.mp3",
+    "dur": 12.19
+   },
+   {
+    "kind": "어떻게 생각했나",
+    "show": "AE : AC = DE : BC",
+    "say": "어떻게 생각했는지 볼까요? 에이이 대 에이씨는 디이 대 비씨",
+    "audio": "audio/n4_s02.mp3",
+    "dur": 4.88
+   },
+   {
+    "kind": "풀이",
+    "show": "AC = 9",
+    "say": "에이씨는 구",
+    "audio": "audio/n4_s03.mp3",
+    "dur": 1.39
+   },
+   {
+    "kind": "풀이",
+    "show": "6 : 9 = 8 : BC",
+    "say": "육 대 구는 팔 대 비씨",
+    "audio": "audio/n4_s04.mp3",
+    "dur": 1.95
+   },
+   {
+    "kind": "풀이",
+    "show": "BC = 12 cm",
+    "say": "비씨는 십이 센티미터",
+    "audio": "audio/n4_s05.mp3",
+    "dur": 1.88
+   },
+   {
+    "kind": "답",
+    "show": "답: 12 cm",
+    "say": "답: 십이 센티미터",
+    "audio": "audio/n4_s06.mp3",
+    "dur": 1.95
+   }
+  ]
+ },
+ {
+  "no": 5,
+  "bday": "Day 70",
+  "bno": 5,
+  "voices": [
+   "F2"
+  ],
+  "segs": [
+   {
+    "kind": "문제",
+    "show": "△ABC에서 DE ∥ BC이고 AD = 2 cm, DB = 3 cm, DE = 4 cm일 때, BC의 길이를 구하세요.",
+    "say": "데이 칠십, 오 번 문제. 삼각형 에이비씨에서 디이 평행 비씨이고 에이디는 이 센티미터, 디비는 삼 센티미터, 디이는 사 센티미터일 때, 비씨의 길이를 구하세요.",
+    "audio": "audio/n5_s01.mp3",
+    "dur": 12.12
+   },
+   {
+    "kind": "어떻게 생각했나",
+    "show": "AB = 5",
+    "say": "어떻게 생각했는지 볼까요? 에이비는 오",
+    "audio": "audio/n5_s02.mp3",
+    "dur": 3.41
+   },
+   {
+    "kind": "풀이",
+    "show": "2 : 5 = 4 : BC",
+    "say": "이 대 오는 사 대 비씨",
+    "audio": "audio/n5_s03.mp3",
+    "dur": 1.88
+   },
+   {
+    "kind": "풀이",
+    "show": "BC = 10 cm",
+    "say": "비씨는 십 센티미터",
+    "audio": "audio/n5_s04.mp3",
+    "dur": 1.81
+   },
+   {
+    "kind": "답",
+    "show": "답: 10 cm",
+    "say": "답: 십 센티미터",
+    "audio": "audio/n5_s05.mp3",
+    "dur": 1.81
+   }
+  ]
+ }
+]
